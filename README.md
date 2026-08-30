@@ -102,6 +102,7 @@ The system contains service-layer rules to protect balance-affecting operations.
 **Stack:** Python · Django · SQLite · HTML/CSS/JS
 
 **Live:** [Valley investment Web Platform](https://www.valleyinvestment.online/)
+
 **Repository:** [Obed200/valley →](https://github.com/Obed200/valley)
 
 </td>
