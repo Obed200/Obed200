@@ -69,7 +69,7 @@ The project focuses on a practical booking workflow, passenger information, rout
 
 **Stack:** Next.js · React · TypeScript
 
-**Live:** [emmy-inky.vercel.app](https://emmy-travel-solutions.vercel.app)
+**Live:** [Emmy Travel Solutions Website](https://emmy-travel-solutions.vercel.app)
 
 **Repository:** [Obed200/emmy →](https://github.com/Obed200/emmy)
 
@@ -83,6 +83,8 @@ A full **digital newspaper platform** with a public publishing site, newsroom ad
 Includes role-based Admin/Editor workflows, article publishing, image uploads, categories, ad placements and analytics.
 
 **Stack:** Next.js · Prisma · SQLite · Auth.js · Recharts
+
+**Live:** [The Meridian News Site](https://github.com/Obed200/meridian)
 
 **Repository:** [Obed200/meridian →](https://github.com/Obed200/meridian)
 
@@ -99,6 +101,7 @@ The system contains service-layer rules to protect balance-affecting operations.
 
 **Stack:** Python · Django · SQLite · HTML/CSS/JS
 
+**Live:** [Valley investment Web Platform](https://www.valleyinvestment.online/)
 **Repository:** [Obed200/valley →](https://github.com/Obed200/valley)
 
 </td>
@@ -106,11 +109,14 @@ The system contains service-layer rules to protect balance-affecting operations.
 
 ### 📰 The Ledger — Django Edition
 
-A feature-rich **digital news platform** with administrator and author roles, story publishing, photo galleries, spotlight images, embedded YouTube videos and safe link rendering.
+
+The official news and information site for John Calvin School — covering news, education, e-learning, sport and school life, with a full photo gallery, YouTube videos, Safe link rendering and a direct line for parents to contact the school.
 
 Includes separate admin and author dashboards plus automated tests for core publishing features.
 
 **Stack:** Python · Django · HTML/CSS/JS
+
+**Live:** [JOHN CALVIN SCHOOL Official Website](https://theledger.pythonanywhere.com/)
 
 **Repository:** [Obed200/Ledger →](https://github.com/Obed200/Ledger)
 
