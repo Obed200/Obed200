@@ -20,32 +20,156 @@
 
 <div align="center">
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6C63FF&center=true&vCenter=true&width=700&lines=Building+practical+software+solutions;Backend+%7C+Full-Stack+%7C+Database+Systems;Python+%7C+Django+%7C+JavaScript+%7C+React;Learning%2C+building%2C+deploying+and+improving" alt="Typing introduction" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6C63FF&center=true&vCenter=true&width=760&lines=Building+real-world+software+solutions;Full-Stack+%7C+Backend+%7C+Database+Systems;Python+%7C+Django+%7C+TypeScript+%7C+Next.js;Designing%2C+building%2C+deploying+and+improving" alt="Typing introduction" /></a>
 
 </div>
 
 ## 👨‍💻 About Me
 
-I'm **TWIRINGIYIMANA Obed**, an Information Technology student at the **University of Rwanda** and a full-stack software developer focused on building practical digital solutions.
+I'm **TWIRINGIYIMANA Obed**, an Information Technology student at the **University of Rwanda** and a full-stack software developer focused on turning real-world problems into useful software.
 
-I enjoy turning real-world problems into useful software — from web platforms and business systems to data-driven and AI-assisted applications. My strongest interests are **backend engineering, full-stack development, databases, UI/UX, machine learning, and modern developer tooling**.
+I build web applications, business systems, dashboards and data-driven platforms. I enjoy working across the stack — from **database and backend architecture** to APIs, authentication, dashboards and user-facing interfaces.
 
 <div align="center">
 
-| 🎓 Education | 💻 Development | 🌍 Location | 🤝 Availability |
+| 🎓 Education | 💻 Role | 🧠 Focus | 📍 Based in |
 |---|---|---|---|
-| Information Technology<br>University of Rwanda | Full-Stack / Backend | Kigali, Rwanda 🇷🇼 | Open to collaboration |
+| Information Technology<br/>University of Rwanda | Full-Stack Developer | Backend · Systems · AI | Kigali, Rwanda 🇷🇼 |
 
 </div>
 
-- 🐍 Building with **Python & Django**
-- ⚙️ Experience with **C#, Java, JavaScript, Node.js and REST APIs**
-- 🗄️ Working with **SQL and MongoDB** databases
-- 🤖 Exploring **machine learning and AI-assisted development**
-- 🎨 Interested in clean, practical **UI/UX design**
-- ☁️ Learning more about **cloud, networking and cybersecurity**
+### What I bring
 
-> **My goal:** build reliable software that solves real problems and keeps getting better with every project.
+- 🐍 **Python & Django** for robust backend systems and business logic
+- ⚛️ **React, Next.js & TypeScript** for modern web applications
+- ⚙️ **Java, C# & JavaScript** across different development environments
+- 🗄️ **SQL, SQLite, MongoDB & database design**
+- 🔐 Authentication, role-based access and admin workflows
+- 📊 Dashboards, analytics and data-driven applications
+- 🤖 AI-assisted development and growing interest in machine learning
+- ☁️ Deployment, cloud infrastructure, networking and cybersecurity
+
+> **I don't just build pages — I build systems around problems.**
+
+---
+
+## 🚀 Featured Work
+
+> A selection of my most recent and substantial projects — chosen to show the range of systems I can design and build.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🚌 Emmy Travel Solutions
+
+A **bus-ticket reservation platform** designed to simplify booking travel without requiring customers to create an account.
+
+The project focuses on a practical booking workflow, passenger information, route selection and a customer-friendly reservation experience.
+
+**Stack:** Next.js · React · TypeScript
+
+**Live:** [emmy-inky.vercel.app](https://emmy-inky.vercel.app)
+
+**Repository:** [Obed200/emmy →](https://github.com/Obed200/emmy)
+
+</td>
+<td width="50%" valign="top">
+
+### 📰 The Meridian Post
+
+A full **digital newspaper platform** with a public publishing site, newsroom administration and real page-view analytics.
+
+Includes role-based Admin/Editor workflows, article publishing, image uploads, categories, ad placements and analytics.
+
+**Stack:** Next.js · Prisma · SQLite · Auth.js · Recharts
+
+**Repository:** [Obed200/meridian →](https://github.com/Obed200/meridian)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 💰 Valley Investment
+
+A **Django investment-management platform** with user registration, investment plans, payment-proof uploads, approval workflows, daily earnings, welcome bonuses, referrals and withdrawals.
+
+The system contains service-layer rules to protect balance-affecting operations.
+
+**Stack:** Python · Django · SQLite · HTML/CSS/JS
+
+**Repository:** [Obed200/valley →](https://github.com/Obed200/valley)
+
+</td>
+<td width="50%" valign="top">
+
+### 📰 The Ledger — Django Edition
+
+A feature-rich **digital news platform** with administrator and author roles, story publishing, photo galleries, spotlight images, embedded YouTube videos and safe link rendering.
+
+Includes separate admin and author dashboards plus automated tests for core publishing features.
+
+**Stack:** Python · Django · HTML/CSS/JS
+
+**Repository:** [Obed200/Ledger →](https://github.com/Obed200/Ledger)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 💳 Investment Platform
+
+A Django-based financial application with dedicated modules for accounts, investments, payments, referrals, transactions, notifications and dashboards.
+
+The architecture is organized into separate Django applications around core business domains.
+
+**Stack:** Python · Django · SQL
+
+**Repository:** [Obed200/investmentplatform →](https://github.com/Obed200/investmentplatform)
+
+</td>
+<td width="50%" valign="top">
+
+### 🏫 GS Kabuga School
+
+A school website project created as a foundation for a larger education and school-management ecosystem.
+
+Built around presenting school information and creating a digital presence for the institution.
+
+**Stack:** HTML · CSS · JavaScript
+
+**Repository:** [Obed200/GS-KABUGA →](https://github.com/Obed200/GS-KABUGA)
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+<a href="https://github.com/Obed200?tab=repositories"><b>🔎 Explore all 30+ repositories →</b></a>
+
+</div>
+
+---
+
+## 🧩 What My Projects Show
+
+<div align="center">
+
+| Area | Experience demonstrated |
+|---|---|
+| 🏗️ **Backend** | Django applications, business logic, services and APIs |
+| 🌐 **Full-Stack** | Next.js / React applications with complete user flows |
+| 🗄️ **Data** | Relational databases, SQLite, SQL and MongoDB concepts |
+| 🔐 **Security & Auth** | Authentication, roles, protected dashboards and safe input handling |
+| 📊 **Analytics** | Real page-view tracking and data visualization |
+| 📰 **Content Systems** | Newsrooms, editors, authors, galleries and publishing workflows |
+| 💼 **Business Systems** | Investment, payments, referrals, transactions and admin workflows |
+| 🎨 **UI/UX** | Responsive interfaces, dashboards and user-focused workflows |
+
+</div>
 
 ---
 
@@ -55,80 +179,19 @@ I enjoy turning real-world problems into useful software — from web platforms 
 
 ### Languages
 
-<img src="https://skillicons.dev/icons?i=python,java,cs,js,html,css" alt="Programming languages" />
+<img src="https://skillicons.dev/icons?i=python,typescript,javascript,java,cs,html,css" alt="Programming languages" />
 
 ### Frameworks & Platforms
 
-<img src="https://skillicons.dev/icons?i=django,nodejs,react,nextjs,bootstrap" alt="Frameworks and platforms" />
+<img src="https://skillicons.dev/icons?i=django,nextjs,react,nodejs,bootstrap,tailwind" alt="Frameworks and platforms" />
 
 ### Databases, Tools & Deployment
 
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,git,github,vscode,vercel,firebase" alt="Databases tools and platforms" />
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,sqlite,git,github,vscode,vercel,firebase" alt="Databases tools and platforms" />
 
 </div>
 
-**Core areas:** `Backend Engineering` · `Full-Stack Development` · `REST APIs` · `Database Design` · `UI/UX` · `Machine Learning` · `AI-Assisted Development` · `Cloud & Deployment`
-
----
-
-## 🚀 Featured Work
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 💰 Investment Platforms
-
-Investment-management experiences with dashboards, authentication, deposits, withdrawals and administrative workflows.
-
-**Stack:** Next.js · React · Firebase · Tailwind CSS
-
-<a href="https://github.com/Obed200/kikku-investments"><b>View project →</b></a>
-
-</td>
-<td width="50%" valign="top">
-
-### 🏫 GS Kabuga School
-
-A school website foundation created as the starting point for a larger school management and learning platform.
-
-**Stack:** HTML · CSS · JavaScript
-
-<a href="https://github.com/Obed200/GS-KABUGA"><b>View project →</b></a>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🏢 Ubwiza Apartment
-
-A web project focused on presenting apartment and property information through a modern interface.
-
-**Stack:** JavaScript · Web Development
-
-<a href="https://github.com/Obed200/UBWIZAAPARTMENT"><b>View project →</b></a>
-
-</td>
-<td width="50%" valign="top">
-
-### 🤖 ML Experiments
-
-Python-based experimentation around machine learning and data-oriented development.
-
-**Stack:** Python · Machine Learning
-
-<a href="https://github.com/Obed200/ML"><b>View project →</b></a>
-
-</td>
-</tr>
-</table>
-
-<div align="center">
-
-<a href="https://github.com/Obed200?tab=repositories"><b>🔎 Explore all repositories →</b></a>
-
-</div>
+**Core areas:** `Backend Engineering` · `Full-Stack Development` · `REST APIs` · `Database Design` · `Authentication` · `Dashboards` · `UI/UX` · `Machine Learning` · `AI-Assisted Development` · `Cloud & Deployment`
 
 ---
 
@@ -153,65 +216,37 @@ Python-based experimentation around machine learning and data-oriented developme
 
 ---
 
-## 🧠 My Development Workflow
-
-<div align="center">
+## 🧠 My Engineering Approach
 
 ```text
-┌─────────────────────┐
-│  REAL-WORLD PROBLEM │
-└──────────┬──────────┘
-           ↓
-┌─────────────────────┐
-│ Requirements & UX   │
-└──────────┬──────────┘
-           ↓
-┌─────────────────────┐
-│ System & DB Design  │
-└──────────┬──────────┘
-           ↓
-┌─────────────────────┐
-│ Backend / APIs      │
-└──────────┬──────────┘
-           ↓
-┌─────────────────────┐
-│ Frontend Experience │
-└──────────┬──────────┘
-           ↓
-┌─────────────────────┐
-│ Test → Deploy       │
-└──────────┬──────────┘
-           ↓
-┌─────────────────────┐
-│ Improve & Maintain  │
-└─────────────────────┘
+REAL PROBLEM
+     ↓
+Understand users & requirements
+     ↓
+Design the system + database
+     ↓
+Build backend + business logic
+     ↓
+Create frontend + user experience
+     ↓
+Test critical workflows
+     ↓
+Deploy → Monitor → Improve
 ```
 
-</div>
-
-I use modern AI development tools such as **ChatGPT, GitHub Copilot and Cursor** as productivity partners for research, debugging, prototyping and generating ideas — while keeping the engineering decisions and final implementation under my control.
+I use tools such as **ChatGPT, GitHub Copilot and Cursor** to accelerate research, debugging, prototyping and exploration while keeping the architecture, engineering decisions and final implementation under my control.
 
 ---
 
 ## 🎯 Current Focus
 
-<table>
-<tr>
-<td>🐍</td><td><b>Django & Python</b><br/>Building stronger backend systems and APIs.</td>
-</tr>
-<tr>
-<td>⚛️</td><td><b>React & Next.js</b><br/>Creating modern full-stack applications.</td>
-</tr>
-<tr>
-<td>🗄️</td><td><b>Database Engineering</b><br/>Designing reliable data-driven systems.</td>
-</tr>
-<tr>
-<td>🤖</td><td><b>AI & Machine Learning</b><br/>Learning how intelligent systems can solve practical problems.</td>
-</tr>
-<tr>
-<td>☁️</td><td><b>Cloud & Security</b><br/>Growing my skills in deployment, networking and cybersecurity.</td>
-</tr>
-</table>
+- 🐍 Building deeper expertise in **Django, Python and backend architecture**
+- ⚛️ Strengthening **React, Next.js and TypeScript** skills
+- 🗄️ Improving **database architecture and data modeling**
+- 🤖 Exploring **AI and machine-learning applications**
+- ☁️ Learning more about **cloud deployment and infrastructure**
+- 🔐 Developing stronger **networking and cybersecurity** knowledge
+- 🚀 Turning practical ideas into **real, deployable products**
 
 ---
 
