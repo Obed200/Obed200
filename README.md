@@ -69,7 +69,7 @@ The project focuses on a practical booking workflow, passenger information, rout
 
 **Stack:** Next.js · React · TypeScript
 
-**Live:** [emmy-inky.vercel.app](https://emmy-inky.vercel.app)
+**Live:** [emmy-inky.vercel.app](https://emmy-travel-solutions.vercel.app)
 
 **Repository:** [Obed200/emmy →](https://github.com/Obed200/emmy)
 
