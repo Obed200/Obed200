@@ -84,28 +84,16 @@ Includes role-based Admin/Editor workflows, article publishing, image uploads, c
 
 **Stack:** Next.js · Prisma · SQLite · Auth.js · Recharts
 
-**Live:** [The Meridian News Site](https://github.com/Obed200/meridian)
+**Live:** [The Meridian News Site](https://meridian-kappa-six-45.vercel.app/)
 
 **Repository:** [Obed200/meridian →](https://github.com/Obed200/meridian)
 
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
 
-### 💰 Valley Investment
 
-A **Django investment-management platform** with user registration, investment plans, payment-proof uploads, approval workflows, daily earnings, welcome bonuses, referrals and withdrawals.
 
-The system contains service-layer rules to protect balance-affecting operations.
-
-**Stack:** Python · Django · SQLite · HTML/CSS/JS
-
-**Live:** [Valley investment Web Platform](https://www.valleyinvestment.online/)
-
-**Repository:** [Obed200/valley →](https://github.com/Obed200/valley)
-
-</td>
 <td width="50%" valign="top">
 
 ### 📰 The Ledger — Django Edition
@@ -117,26 +105,14 @@ Includes separate admin and author dashboards plus automated tests for core publ
 
 **Stack:** Python · Django · HTML/CSS/JS
 
-**Live:** [JOHN CALVIN SCHOOL Official Website](https://theledger.pythonanywhere.com/)
+**Live:** [JOHN CALVIN SCHOOL of Muyumbu](https://www.johncalvin.site/)
 
 **Repository:** [Obed200/Ledger →](https://github.com/Obed200/Ledger)
 
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
 
-### 💳 Investment Platform
-
-A Django-based financial application with dedicated modules for accounts, investments, payments, referrals, transactions, notifications and dashboards.
-
-The architecture is organized into separate Django applications around core business domains.
-
-**Stack:** Python · Django · SQL
-
-**Repository:** [Obed200/investmentplatform →](https://github.com/Obed200/investmentplatform)
-
-</td>
 <td width="50%" valign="top">
 
 ### 🏫 GS Kabuga School
