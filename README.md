@@ -5,7 +5,7 @@
 <br />
 
 <a href="https://github.com/Obed200"><img src="https://img.shields.io/badge/GitHub-Obed200-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="https://t-obed-portfolio-orlw.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-6C63FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+<a href="https://twiringiyimanaobed.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-6C63FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/twiringiyimana-obed-77287632a/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 
 <br /><br />
@@ -237,8 +237,9 @@ I use tools such as **ChatGPT, GitHub Copilot and Cursor** to accelerate researc
 
 <div align="center">
 
-<a href="https://t-obed-portfolio-orlw.vercel.app/"><img src="https://img.shields.io/badge/🌐_Portfolio-6C63FF?style=for-the-badge" alt="Portfolio" /></a>
+<a href="https://twiringiyimanaobed.vercel.app/"><img src="https://img.shields.io/badge/🌐_Portfolio-6C63FF?style=for-the-badge" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/twiringiyimana-obed-77287632a/"><img src="https://img.shields.io/badge/💼_LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+<a href="https://twiringiyimanaobed.netlify.app/"><img src="https://img.shields.io/badge/🛠️_Freelance_Services-00A86B?style=for-the-badge" alt="Freelance services" /></a>
 <a href="https://github.com/Obed200"><img src="https://img.shields.io/badge/💻_GitHub-181717?style=for-the-badge" alt="GitHub" /></a>
 
 <br /><br />
